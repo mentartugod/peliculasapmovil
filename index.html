@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Películas App</title>
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="logo">🎬 PelisApp</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar películas...">
+      <button id="searchBtn">🔍</button>
+    </div>
+  </header>
+
+  <nav class="categories">
+    <button class="category-btn" data-category="action">Acción</button>
+    <button class="category-btn" data-category="comedy">Comedia</button>
+    <button class="category-btn" data-category="drama">Drama</button>
+    <button class="category-btn" data-category="horror">Terror</button>
+    <button class="category-btn" data-category="romance">Romance</button>
+  </nav>
+
+  <main class="main-content">
+    <section class="trending">
+      <h2>🔥 En Tendencia</h2>
+      <div class="movie-grid" id="trendingMovies"></div>
+    </section>
+
+    <section class="results">
+      <h2>🎞️ Resultados de búsqueda</h2>
+      <div class="movie-grid" id="searchResults"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 PelisApp | API de películas</p>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
